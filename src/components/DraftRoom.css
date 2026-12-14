@@ -477,16 +477,10 @@
     columns: 1;
   }
 
-  /* One swipeable row of actions instead of three rows of buttons. */
+  /* Actions take the full width and wrap onto as many rows as they need,
+     so every button stays visible (a swipeable row hid most of them). */
   .dr-actions {
-    flex-wrap: nowrap;
-    overflow-x: auto;
     width: 100%;
-    padding-bottom: 2px;
-  }
-
-  .dr-actions .btn {
-    flex: 0 0 auto;
   }
 }
 
