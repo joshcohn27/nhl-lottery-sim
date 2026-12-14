@@ -113,9 +113,8 @@ function DrawnBall({ n, isNew }: { n: number; isNew: boolean }) {
 function BallSlot({ idx }: { idx: number }) {
   return (
     <div
+      className="lotto-ball-slot"
       style={{
-        width: 64,
-        height: 64,
         borderRadius: "50%",
         border: "2px dashed #b9b9c2",
         display: "flex",

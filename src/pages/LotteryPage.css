@@ -351,3 +351,26 @@
   background: linear-gradient(#141414, #141414) bottom / 100% 1.5px no-repeat;
   letter-spacing: -0.02em;
 }
+
+.lotto-ball-slot {
+  width: 64px;
+  height: 64px;
+}
+
+/* Smallest phones: four 64px balls are wider than the card, so they ran into
+   its border at 320px. Shrink them just enough to fit inside the padding. */
+@media (max-width: 380px) {
+  .ball-display {
+    gap: var(--space-2);
+  }
+
+  .lotto-ball,
+  .lotto-ball-slot {
+    width: 52px;
+    height: 52px;
+  }
+
+  .lotto-ball-number {
+    font-size: 23px;
+  }
+}
