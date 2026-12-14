@@ -480,6 +480,11 @@ select {
   height: 28px;
 }
 
+/* Shorter name on phones (see the 720px block below) so it isn't cut off. */
+.site-wordmark-short {
+  display: none;
+}
+
 .site-header-tabs {
   display: flex;
   align-items: center;
@@ -591,6 +596,14 @@ select {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+  }
+
+  .site-wordmark-full {
+    display: none;
+  }
+
+  .site-wordmark-short {
+    display: inline;
   }
 
   .site-header-tabs {

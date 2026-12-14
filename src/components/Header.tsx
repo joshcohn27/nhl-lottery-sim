@@ -18,7 +18,8 @@ export function Header() {
       <div className="site-header-inner">
         <NavLink to="/" className="site-wordmark">
           <img src="/favicon.svg" alt="" aria-hidden="true" />
-          <span>NHL Mock Draft Simulator</span>
+          <span className="site-wordmark-full">NHL Mock Draft Simulator</span>
+          <span className="site-wordmark-short">NHL Mock Draft</span>
         </NavLink>
 
         <nav className="site-header-tabs" aria-label="Primary">
