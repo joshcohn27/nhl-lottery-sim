@@ -1916,7 +1916,7 @@ export default function LotteryPage() {
                     return (
                       <tr key={`${row.id}-${row.balls.join("-")}`}>
                         <td>{row.id}</td>
-                        <td style={{ fontWeight: 700, color: "var(--color-purple)" }}>
+                        <td className="combo-balls" style={{ fontWeight: 700, color: "var(--color-purple)" }}>
                           {row.balls.map((ball) => String(ball).padStart(2, "0")).join(" - ")}
                         </td>
                         <td style={{ color: isRedraw ? "var(--color-danger)" : "var(--color-text)", fontWeight: 700 }}>

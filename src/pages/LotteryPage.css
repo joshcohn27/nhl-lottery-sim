@@ -228,6 +228,36 @@
   overflow: auto;
 }
 
+/* Phones: the big three-line title pushed Close off the panel at 320px, and
+   each combination wrapped onto four lines so only ~3 rows fit. */
+@media (max-width: 720px) {
+  .modal-header {
+    padding: var(--space-3) var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .modal-header > div {
+    min-width: 0;
+  }
+
+  .modal-header .btn {
+    flex: 0 0 auto;
+  }
+
+  .modal-title {
+    font-size: var(--font-size-lg);
+    line-height: 1.25;
+  }
+
+  .modal-search {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .modal-body .combo-balls {
+    white-space: nowrap;
+  }
+}
+
 /* Mobile: the lottery standings' team cell can carry a logo, name, status
    pill, AND "Ball N" chips (after 3 balls are drawn) - on a narrow screen
    that's too much for one line inside the sticky team column, so let it
