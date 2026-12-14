@@ -482,6 +482,28 @@
   .dr-actions {
     width: 100%;
   }
+
+  /* Bigger touch targets without changing the look: an invisible hit area
+     around the favorite star (25x24 -> ~35x44) and the Select All / Clear
+     links (20px tall -> 44px). Sized so neighbors' areas don't overlap. */
+  .dr-star,
+  .ds-links button {
+    position: relative;
+  }
+
+  .dr-star::after,
+  .ds-links button::after {
+    content: "";
+    position: absolute;
+  }
+
+  .dr-star::after {
+    inset: -10px -5px;
+  }
+
+  .ds-links button::after {
+    inset: -12px -8px;
+  }
 }
 
 /* Draft settings (shown before round 1) */
