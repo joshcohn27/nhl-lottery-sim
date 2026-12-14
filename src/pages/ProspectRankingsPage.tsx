@@ -3,6 +3,7 @@ import { DRAFT_YEAR, PROSPECTS_UPDATED } from "../lib/config";
 import {
   eliteProspectsUrl,
   formatIsoDate,
+  formatProspectMeta,
   parseProspectsCsv,
   prospectMatchesPositionFilter,
   type Prospect,
@@ -98,7 +99,7 @@ export default function ProspectRankingsPage() {
       </div>
 
       <div className="stat-table-scroll" style={{ paddingBottom: "var(--space-10)" }}>
-        <table className="stat-table">
+        <table className="stat-table prospects-table">
           <thead>
             <tr>
               <th style={{ width: 50 }}>Rank</th>
@@ -122,6 +123,7 @@ export default function ProspectRankingsPage() {
                   >
                     {p.name}
                   </a>
+                  <span className="prospects-table-meta">{formatProspectMeta(p)}</span>
                 </td>
                 <td>{p.pos}</td>
                 <td>{p.league}</td>

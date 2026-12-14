@@ -379,6 +379,26 @@ select {
   border-bottom-style: solid;
 }
 
+/* Prospect Rankings on phones: like the draft room board, position, league
+   and team sit under the name instead of in columns off to the right. */
+.prospects-table-meta {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .prospects-table th:nth-child(n + 3),
+  .prospects-table td:nth-child(n + 3) {
+    display: none;
+  }
+
+  .prospects-table-meta {
+    display: block;
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+  }
+}
+
 /* Prospect Rankings: "Last updated" badge right under the page title. */
 .prospects-updated-row {
   text-align: center;
