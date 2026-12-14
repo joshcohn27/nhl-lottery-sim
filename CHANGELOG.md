@@ -13,6 +13,10 @@ here. Automated standings updates (`chore: update standings`) do not.
 
 Versions before 2.5.0 were assigned retroactively from the commit history.
 
+## 2.14.1 - 2026-12-13
+- Prospect Rankings: the last-updated date is now a badge right under the
+  page title instead of small grey text.
+
 ## 2.14.0 - 2026-12-13
 - Dark mode. Follows the browser's light/dark setting by default; a Theme
   setting in the footer can force Light or Dark (saved in the browser). Team

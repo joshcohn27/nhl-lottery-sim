@@ -51,18 +51,11 @@ export default function ProspectRankingsPage() {
       <div className="page-title-frame">
         <h1 className="page-title">{DRAFT_YEAR} Prospect Rankings</h1>
       </div>
+      <div className="prospects-updated-row">
+        <span className="prospects-updated">Last updated {formatIsoDate(PROSPECTS_UPDATED)}</span>
+      </div>
       <p style={{ textAlign: "center", color: "var(--color-text-muted)", marginBottom: "var(--space-2)" }}>
         Ranked board of {DRAFT_YEAR} NHL Draft-eligible prospects.
-      </p>
-      <p
-        style={{
-          textAlign: "center",
-          color: "var(--color-text-muted)",
-          fontSize: "var(--font-size-xs)",
-          marginBottom: "var(--space-1)",
-        }}
-      >
-        Rankings last updated {formatIsoDate(PROSPECTS_UPDATED)}.
       </p>
       <p
         style={{
