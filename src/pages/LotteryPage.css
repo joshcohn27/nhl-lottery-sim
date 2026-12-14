@@ -18,7 +18,7 @@
 .lottery-machine {
   max-width: 620px;
   margin: 0 auto var(--space-8);
-  background: var(--color-white);
+  background: var(--color-surface);
   border: 1px solid var(--color-divider);
   border-radius: var(--radius-md);
   padding: var(--space-6);
@@ -78,7 +78,7 @@
 .result-team-name {
   font-size: var(--font-size-lg);
   font-weight: var(--font-weight-bold);
-  color: #1a7f37;
+  color: var(--color-success);
 }
 
 .btn-row {
@@ -112,7 +112,7 @@
 }
 
 .lottery-row-alive {
-  box-shadow: inset 3px 0 0 #1a7f37;
+  box-shadow: inset 3px 0 0 var(--color-success);
 }
 
 .lottery-row-eliminated {
@@ -129,13 +129,13 @@
 }
 
 .pill-alive {
-  background: rgba(26, 127, 55, 0.12);
-  color: #1a7f37;
+  background: var(--color-success-tint);
+  color: var(--color-success);
 }
 
 .pill-out {
-  background: rgba(169, 68, 66, 0.12);
-  color: #a94442;
+  background: var(--color-danger-tint);
+  color: var(--color-danger);
 }
 
 .pill-won {
@@ -186,7 +186,7 @@
 .modal-panel {
   width: min(1040px, 100%);
   max-height: 86vh;
-  background: var(--color-white);
+  background: var(--color-surface);
   border: 1px solid var(--color-divider);
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -272,7 +272,7 @@
   position: fixed;
   inset: 0;
   z-index: 2000;
-  background: var(--color-white);
+  background: var(--color-surface);
 }
 
 .save-view iframe {

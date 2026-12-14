@@ -4,16 +4,30 @@
  * custom properties rather than hardcoding values.
  */
 :root {
+  color-scheme: light;
+
   /* Color */
-  --color-purple: #7b5ea7;
+  --color-purple: #7b5ea7; /* accent text, borders, rules */
+  --color-purple-fill: #7b5ea7; /* filled buttons/tabs behind white text */
   --color-purple-header: #8e6fc0;
   --color-purple-dark: #5b3f8c;
   --color-purple-tint: #f3f0f8;
   --color-divider: #e3e3e8;
   --color-text: #333333;
   --color-text-muted: #6b6b75;
-  --color-white: #ffffff;
-  --color-bg: #ffffff;
+  --color-text-faint: #b9b9c2;
+  --color-white: #ffffff; /* text on purple; stays white in dark mode */
+  --color-bg: #ffffff; /* page background */
+  --color-surface: #ffffff; /* cards, panels, inputs */
+  --color-hover: #faf9fc;
+  --color-on-clock: #e9e1f5;
+  --color-band: #ececec;
+  --color-band-text: #666666;
+  --color-success: #1a7f37;
+  --color-success-tint: rgba(26, 127, 55, 0.12);
+  --color-danger: #a94442;
+  --color-danger-tint: rgba(169, 68, 66, 0.12);
+  --color-tooltip-bg: #333333;
   --color-chip-fallback-text: #ffffff;
 
   /* Type */
@@ -48,6 +62,30 @@
 
   /* Logos */
   --logo-size: 26px;
+}
+
+/* Dark mode. data-theme is set on <html> by the inline script in index.html
+   (before first paint) and by src/lib/theme.ts when the setting changes. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-purple: #a88ce0;
+  --color-purple-tint: #2b2538;
+  --color-divider: #34313c;
+  --color-text: #e7e5eb;
+  --color-text-muted: #a3a0ad;
+  --color-text-faint: #5f5c68;
+  --color-bg: #141318;
+  --color-surface: #1e1c23;
+  --color-hover: #24212b;
+  --color-on-clock: #3a2f50;
+  --color-band: #28262e;
+  --color-band-text: #a3a0ad;
+  --color-success: #4cc26a;
+  --color-success-tint: rgba(76, 194, 106, 0.15);
+  --color-danger: #f07a74;
+  --color-danger-tint: rgba(240, 122, 116, 0.15);
+  --color-tooltip-bg: #3b3846;
 }
 
 * {
@@ -90,7 +128,7 @@ select {
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
-  background: var(--color-purple);
+  background: var(--color-purple-fill);
   color: var(--color-white);
   font-family: var(--font-sans);
   font-weight: var(--font-weight-bold);
@@ -116,7 +154,7 @@ select {
 }
 
 .btn-outline {
-  background: var(--color-white);
+  background: var(--color-surface);
   color: var(--color-purple);
   border: 2px solid var(--color-purple);
   border-bottom: 2px solid var(--color-purple);
@@ -142,7 +180,7 @@ select {
   padding: var(--space-2) var(--space-3);
   font-size: var(--font-size-base);
   color: var(--color-text);
-  background: var(--color-white);
+  background: var(--color-surface);
 }
 
 /* Custom tooltip: appears instantly on hover/focus (no native browser
@@ -166,7 +204,7 @@ select {
   transform: translateY(2px);
   width: max-content;
   max-width: min(280px, calc(100vw - 2 * var(--space-4)));
-  background: var(--color-text);
+  background: var(--color-tooltip-bg);
   color: var(--color-white);
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-regular);
@@ -189,7 +227,7 @@ select {
   top: 100%;
   left: 14px;
   border: 5px solid transparent;
-  border-top-color: var(--color-text);
+  border-top-color: var(--color-tooltip-bg);
 }
 
 .tooltip-trigger:hover .tooltip-bubble,
@@ -259,8 +297,8 @@ select {
 }
 
 .stat-table .end-of-lottery-row td {
-  background: #ececec;
-  color: #666;
+  background: var(--color-band);
+  color: var(--color-band-text);
   text-align: center;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -280,6 +318,12 @@ select {
   height: var(--logo-size);
   flex: 0 0 var(--logo-size);
   object-fit: contain;
+}
+
+/* Dark logos (Tampa Bay, Toronto, Vancouver...) vanish on the dark page; a
+   thin light outline keeps every logo readable without changing its colors. */
+:root[data-theme="dark"] .team-logo {
+  filter: drop-shadow(0 0 0.6px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 0.6px rgba(255, 255, 255, 0.9));
 }
 
 .team-logo-chip {
@@ -346,7 +390,7 @@ select {
   .stat-table-scroll .stat-table th:nth-child(-n + 2),
   .stat-table-scroll .stat-table td:nth-child(-n + 2) {
     position: sticky;
-    background: var(--color-white);
+    background: var(--color-bg);
     z-index: 1;
   }
 
@@ -363,7 +407,7 @@ select {
   /* The full-width divider cell is also a "first column" cell, so the sticky
      rule above would paint it white and leave its centered label off-screen. */
   .stat-table-scroll .stat-table .end-of-lottery-row td {
-    background: #ececec;
+    background: var(--color-band);
     text-align: left;
     padding-left: var(--space-3);
   }
@@ -544,4 +588,20 @@ select {
 .site-version {
   margin-top: var(--space-1);
   opacity: 0.7;
+}
+
+.site-theme {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.site-theme select {
+  font-size: var(--font-size-xs);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-sm);
+  padding: 2px var(--space-2);
 }

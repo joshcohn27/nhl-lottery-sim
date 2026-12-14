@@ -85,7 +85,7 @@
 }
 
 .dr-cell.is-on-clock {
-  background: #e9e1f5;
+  background: var(--color-on-clock);
   box-shadow:
     inset 0 0 0 2px var(--color-purple),
     inset 0 -5px 0 var(--color-purple);
@@ -170,7 +170,7 @@
 .dr-tab {
   border: 1px solid var(--color-divider);
   border-right-width: 0;
-  background: var(--color-white);
+  background: var(--color-surface);
   color: var(--color-text);
   font: inherit;
   font-size: var(--font-size-sm);
@@ -189,8 +189,8 @@
 }
 
 .dr-tab.is-active {
-  background: var(--color-purple);
-  border-color: var(--color-purple);
+  background: var(--color-purple-fill);
+  border-color: var(--color-purple-fill);
   color: var(--color-white);
 }
 
@@ -220,7 +220,7 @@
 .dr-toggle {
   border: 1px solid var(--color-divider);
   border-radius: var(--radius-sm);
-  background: var(--color-white);
+  background: var(--color-surface);
   color: var(--color-text);
   font: inherit;
   font-size: var(--font-size-sm);
@@ -260,7 +260,7 @@
 }
 
 .dr-prospect:hover {
-  background: #faf9fc;
+  background: var(--color-hover);
 }
 
 .dr-prospect.is-drafted .dr-num,
@@ -274,7 +274,7 @@
   padding: 2px 4px;
   font-size: 20px;
   line-height: 1;
-  color: #b9b9c2;
+  color: var(--color-text-faint);
   cursor: pointer;
 }
 
@@ -624,7 +624,7 @@
 }
 
 .ds-team:hover {
-  background: #faf9fc;
+  background: var(--color-hover);
   opacity: 0.8;
 }
 
@@ -693,7 +693,7 @@
 }
 
 .dr-clock.is-low {
-  color: #a94442;
+  color: var(--color-danger);
 }
 
 .dr-start {

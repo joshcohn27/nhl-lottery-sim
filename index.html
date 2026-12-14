@@ -42,6 +42,21 @@
     />
 
     <link rel="canonical" href="https://hockeylotto.com" />
+
+    <!-- Set the theme before first paint so dark mode never flashes white.
+         Mirrors src/lib/theme.ts (same storage key and rules). -->
+    <script>
+      (function () {
+        var setting = null;
+        try {
+          setting = localStorage.getItem("nhl-mock-theme");
+        } catch (e) {}
+        var dark =
+          setting === "dark" ||
+          (setting !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
   </head>
 
   <body>

@@ -1919,7 +1919,7 @@ export default function LotteryPage() {
                         <td style={{ fontWeight: 700, color: "var(--color-purple)" }}>
                           {row.balls.map((ball) => String(ball).padStart(2, "0")).join(" - ")}
                         </td>
-                        <td style={{ color: isRedraw ? "#a94442" : "var(--color-text)", fontWeight: 700 }}>
+                        <td style={{ color: isRedraw ? "var(--color-danger)" : "var(--color-text)", fontWeight: 700 }}>
                           {comboRowTeamName(row)}
                         </td>
                         <td>{isRedraw ? "--" : row.slot}</td>

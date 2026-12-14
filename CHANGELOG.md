@@ -13,6 +13,11 @@ here. Automated standings updates (`chore: update standings`) do not.
 
 Versions before 2.5.0 were assigned retroactively from the commit history.
 
+## 2.14.0 - 2026-12-13
+- Dark mode. Follows the browser's light/dark setting by default; a Theme
+  setting in the footer can force Light or Dark (saved in the browser). Team
+  logos get a thin light outline in dark mode so dark logos stay visible.
+
 ## 2.13.0 - 2026-12-13
 - Prospect rankings updated: 99 players, ordered by average rank across
   Daily Faceoff, THN/Ferrari, TSN/Button and Tankathon, with Sundström moved
