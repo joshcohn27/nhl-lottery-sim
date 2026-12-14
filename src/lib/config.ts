@@ -5,6 +5,9 @@ export const SEASON_START_YEAR = DRAFT_YEAR - 1;
 export const SEASON_LABEL = `${SEASON_START_YEAR}-${String(DRAFT_YEAR).slice(2)}`;
 export const NHL_SEASON_ID = Number(`${SEASON_START_YEAR}${DRAFT_YEAR}`);
 
+/** Date public/mock/prospects.csv was last updated (YYYY-MM-DD). Bump it with the CSV. */
+export const PROSPECTS_UPDATED = "2026-12-13";
+
 export const LOTTERY_TEAM_COUNT = 16;
 export const MAX_MOVE_UP = 10;
 

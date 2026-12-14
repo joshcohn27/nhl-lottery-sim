@@ -98,6 +98,19 @@ export function prospectMatchesPositionFilter(prospect: Prospect, filter: Prospe
   return true;
 }
 
+/**
+ * "2026-12-13" -> "December 13, 2026". Built from the date parts as a local
+ * date, so it never shifts a day the way new Date("2026-12-13") (UTC) can.
+ */
+export function formatIsoDate(iso: string): string {
+  const [year, month, day] = iso.split("-").map(Number);
+  return new Date(year, month - 1, day).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  });
+}
+
 export function formatProspectMeta(prospect: Prospect): string {
   return [prospect.pos, prospect.league, prospect.team].filter(Boolean).join(" · ");
 }

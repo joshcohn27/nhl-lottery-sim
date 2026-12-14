@@ -1,90 +1,100 @@
 rank,name,pos,league,team,epUrl
 1,Landon DuPont,RD,NCAA,Univ. of Michigan,https://www.eliteprospects.com/player/701503/landon-dupont
-2,Nazar Privalov,RW/C,KHL,CSKA Moskva,https://www.eliteprospects.com/player/993675/nazar-privalov
-3,Sergei Skvortsov,LW,KHL,Torpedo Nizhny Novgorod,https://www.eliteprospects.com/player/993791/sergei-skvortsov
-4,Jonah Neuenschwander,F,NL,EHC Biel-Bienne,https://www.eliteprospects.com/player/709625/jonah-neuenschwander
-5,Alexis Joseph,C,QMJHL,Saint John Sea Dogs,https://www.eliteprospects.com/player/701451/alexis-joseph
-6,Carter Meyer,C,QMJHL,Québec Remparts,https://www.eliteprospects.com/player/978956/carter-meyer
-7,Dima Zhilkin,RW,OHL,Saginaw Spirit,https://www.eliteprospects.com/player/628093/dima-zhilkin
-8,Milan Sundström,C,HockeyAllsvenskan,MoDo Hockey,https://www.eliteprospects.com/player/1010942/milan-sundstrom
-9,Brock England,C,WHL,Seattle Thunderbirds,https://www.eliteprospects.com/player/967191/brock-england
-10,Brock Cripps,RD,WHL,Prince Albert Raiders,https://www.eliteprospects.com/player/701389/brock-cripps
-11,Sammy Nelson,F,NCAA,Univ. of Notre Dame,https://www.eliteprospects.com/player/863816/sammy-nelson
-12,Andrei Pustovoi,RW/C,KHL,Lokomotiv Yaroslavl,https://www.eliteprospects.com/player/996108/andrei-pustovoi
-13,Jaakko Wycisk,RW/C,OHL,Guelph Storm,https://www.eliteprospects.com/player/701479/jaakko-wycisk
-14,Noah Davidson,F,WHL,Medicine Hat Tigers,https://www.eliteprospects.com/player/871017/noah-davidson
-15,Jaxon Jacobson,C,WHL,Brandon Wheat Kings,https://www.eliteprospects.com/player/628056/jaxon-jacobson
-16,Yevgeni Yakunin,C,MHL,MHK Spartak Moskva,https://www.eliteprospects.com/player/993672/yevgeni-yakunin
-17,Luca Santala,C/W,OHL,Kitchener Rangers,https://www.eliteprospects.com/player/1009106/luca-santala
-18,Bosse Meijer,C,SHL,Frölunda HC,https://www.eliteprospects.com/player/876780/bosse-meijer
-19,Timothy Kazda,F,OHL,Guelph Storm,https://www.eliteprospects.com/player/891171/timothy-kazda
-20,Petr Tomek,C,Czechia,Energie Karlovy Vary,https://www.eliteprospects.com/player/937109/petr-tomek
-21,Malik L'Italien,LD,QMJHL,Halifax Mooseheads,https://www.eliteprospects.com/player/908578/malik-l-italien
-22,Jamie Glance,RW/C,QMJHL,Saint John Sea Dogs,https://www.eliteprospects.com/player/783136/jamie-glance
-23,Nolan Fitzhenry,C,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/690041/nolan-fitzhenry
-24,Shaeffer Gordon-Carroll,F,WHL,Medicine Hat Tigers,https://www.eliteprospects.com/player/860250/shaeffer-gordon-carroll
-25,Levi Harper,RD,OHL,Saginaw Spirit,https://www.eliteprospects.com/player/747321/levi-harper
-26,Ryerson Edgar,C,OHL,Niagara IceDogs,https://www.eliteprospects.com/player/1049432/ryerson-edgar
-27,Vladimir Shtyrkhunov,RD,QMJHL,Shawinigan Cataractes,https://www.eliteprospects.com/player/993668/vladimir-shtyrkhunov
-28,Diego Gutierrez,RD,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/701427/diego-gutierrez
-29,Kayden Stroeder,F,WHL,Edmonton Oil Kings,https://www.eliteprospects.com/player/966892/kayden-stroeder
-30,Max Calce,C,DEL,Adler Mannheim,https://www.eliteprospects.com/player/879926/max-calce
-31,Roberts Naudiņš,C/LW,WHL,Penticton Vees,https://www.eliteprospects.com/player/1008169/roberts-naudins
-32,Tomas Selic,RW,Czechia U20,HC Kometa Brno U20,https://www.eliteprospects.com/player/958777/tomas-selic
-33,Aleks Kulemin,C,OHL,Kingston Frontenacs,https://www.eliteprospects.com/player/1092115/aleks-kulemin
-34,Boston Tait,LD,WHL,Wenatchee Wild,https://www.eliteprospects.com/player/966908/boston-tait
-35,Maxmilian Mares,C/W,QMJHL,Rimouski Océanic,https://www.eliteprospects.com/player/933159/maxmilian-mares
-36,Douglas Johnsson,RD,U20 Nationell,Skellefteå AIK U20,https://www.eliteprospects.com/player/1063798/douglas-johnsson
-37,Gunnar Conboy,C,USHL,Green Bay Gamblers,https://www.eliteprospects.com/player/951205/gunnar-conboy
-38,James Scantlebury,C,QMJHL,Québec Remparts,https://www.eliteprospects.com/player/701457/james-scantlebury
-39,Cooper McAslan,RD,OHL,London Knights,https://www.eliteprospects.com/player/1022082/cooper-mcaslan
-40,Ben Geiger,RD,USHL,USNTDP Juniors,https://www.eliteprospects.com/player/690042/ben-geiger
-41,Gavin Burcar,F,WHL,Spokane Chiefs,https://www.eliteprospects.com/player/956634/gavin-burcar
-42,Kohyn Eshkawkogan,RD,OHL,Ottawa 67's,https://www.eliteprospects.com/player/890491/kohyn-eshkawkogan
-43,Lenni Kokkonen,RD,U20 SM-sarja,Kärpät U20,https://www.eliteprospects.com/player/1113813/lenni-kokkonen
-44,Dorian Eklund Aspe,C/W,U20 Nationell,Djurgårdens IF U20,https://www.eliteprospects.com/player/971366/dorian-eklund-aspe
-45,Johnny McLaughlin,F,OHL,Windsor Spitfires,https://www.eliteprospects.com/player/968256/johnny-mclaughlin
-46,David Huk,C,WHL,Tri-City,https://www.eliteprospects.com/player/977169/david-huk
-47,Daniil Yermolov,F,MHL,Krasnaya Armiya Moskva,https://www.eliteprospects.com/player/993670/daniil-yermolov
-48,Filip Kovalcik,LD,QMJHL,Drummondville,https://www.eliteprospects.com/player/958724/filip-kovalcik
-49,Oliver Botka,LD,Slovakia,HK Nitra,https://www.eliteprospects.com/player/961122/oliver-botka
-50,Oskars Lūks,LD,WHL,Prince Albert,https://www.eliteprospects.com/player/955081/oskars-luks
-51,Lukas Kachlir,RD,Czechia U20,Liberec,https://www.eliteprospects.com/player/917756/lukas-kachlir
-52,Freddie Schneider,F,USHL,USNTDP Juniors,https://www.eliteprospects.com/player/951202/freddie-schneider
-53,Benjamin Nyström,C/W,U20 Nationell,Luleå HF U20,https://www.eliteprospects.com/player/1053297/benjamin-nystrom
-54,Roni Kuukasjärvi,RD,U20 SM-sarja,Ilves U20,https://www.eliteprospects.com/player/1032870/roni-kuukasjarvi
-55,Eric Tu,G,WHL,Calgary Hitmen,https://www.eliteprospects.com/player/885753/eric-tu
-56,Michal Hartl,C/W,Czechia U20,HC Kometa Brno U20,https://www.eliteprospects.com/player/982803/michal-hartl
-57,Brenner Lammens,C,OHL,Sarnia Sting,https://www.eliteprospects.com/player/1022121/brenner-lammens
-58,Daniil Savin,C,MHL,SKA-1946,https://www.eliteprospects.com/player/1057262/daniil-savin
-59,Jake Prunty,RD,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/978951/jake-prunty
-60,Rocco Pelosi,C,USHL,USDP,https://www.eliteprospects.com/player/701312/rocco-pelosi
-61,Finnegan Sears,LW,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/701476/finnegan-sears
-62,Drew Roscoe,D,OHL,Saginaw Spirit,https://www.eliteprospects.com/player/701331/drew-roscoe
-63,Easton Walos,C,OHL,Sarnia Sting,https://www.eliteprospects.com/player/862359/easton-walos
-64,Ilya Kolmakov,LW,QMJHL,Sherbrooke Phoenix,https://www.eliteprospects.com/player/896021/ilya-kolmakov
-65,Jonas Schwarz,RW/C,U20 SM-sarja,Lukko,https://www.eliteprospects.com/player/915294/jonas-schwarz
-66,Keaton Ardagh,RW,OHL,Brampton Steelheads,https://www.eliteprospects.com/player/987206/keaton-ardagh
-67,Cam Warren,F,OHL,North Bay,https://www.eliteprospects.com/player/701379/camryn-warren
-68,Alex Forrest,LD,OHL,Kitchener Rangers,https://www.eliteprospects.com/player/1032811/alex-forrest
-69,Abe Barnett,D,OHL,Brantford Bulldogs,https://www.eliteprospects.com/player/617469/abe-barnett
-70,Loui Karlsson,RW,U20 Nationell,Leksands IF,https://www.eliteprospects.com/player/1009026/loui-karlsson
-71,Artyom Mate,D,QMJHL,Charlottetown Islanders,https://www.eliteprospects.com/player/993673/artyom-mate
-72,Oliver Sundberg,RW,U20 Nationell,Djurgårdens IF U20,https://www.eliteprospects.com/player/978511/oliver-sundberg
-73,Odin Vauhkonen,D,WHL,Victoria Royals,https://www.eliteprospects.com/player/862394/odin-vauhkonen
-74,Rhett Sather,D,WHL,Spokane Chiefs,https://www.eliteprospects.com/player/628072/rhett-sather
-75,Trevor Daley Jr.,LW,OHL,Soo,https://www.eliteprospects.com/player/701361/trevor-daley-jr
-76,Genc Ula,D,OHL,Sudbury Wolves,https://www.eliteprospects.com/player/978463/genc-ula
-77,Wiggo Forsberg,F,U20 Nationell,Frölunda HC,https://www.eliteprospects.com/player/971729/wiggo-forsberg
-78,Nolann Héroux,C,QMJHL,Val-d'Or Foreurs,https://www.eliteprospects.com/player/908316/nolann-heroux
-79,Kaden McGregor,C,OHL,Brantford,https://www.eliteprospects.com/player/701314/kaden-mcgregor
-80,Prabh Bhathal,F,WHL,Brandon Wheat Kings,https://www.eliteprospects.com/player/970435/prabh-bhathal
-81,Grady Pichette,RD,WHL,Lethbridge Hurricanes,https://www.eliteprospects.com/player/879898/grady-pichette
-82,Olli Kylmälä,C,U20 SM-sarja,Kärpät U20,https://www.eliteprospects.com/player/1033455/olli-kylmala
-83,Maxim Simko,C,USHL,Muskegon,https://www.eliteprospects.com/player/937119/maxim-simko
-84,Charlie Murata,F,OHL,Flint,https://www.eliteprospects.com/player/987179/charlie-murata
-85,Roman Kozhevnikov,LW,VHL,Chelmet Chelyabinsk,https://www.eliteprospects.com/player/995203/roman-kozhevnikov
-86,Illarion Babkin,RD,MHL,MHK Spartak Moskva,https://www.eliteprospects.com/player/1138530/illarion-babkin
-87,Adam Nemec,LW,OHL,Brantford,https://www.eliteprospects.com/player/986792/adam-nemec
-88,Ben Harvey,F,WHL,Prince Albert,https://www.eliteprospects.com/player/701506/ben-harvey
-89,Felix Timraz-Westin,G,U20 Nationell,Växjö Lakers,https://www.eliteprospects.com/player/887865/felix-timraz-westin
+2,Dima Zhilkin,RW,OHL,Saginaw Spirit,https://www.eliteprospects.com/player/628093/dima-zhilkin
+3,Jonah Neuenschwander,F,NL,EHC Biel-Bienne,https://www.eliteprospects.com/player/709625/jonah-neuenschwander
+4,Sergei Skvortsov,LW,KHL,Torpedo Nizhny Novgorod,https://www.eliteprospects.com/player/993791/sergei-skvortsov
+5,Milan Sundström,C,HockeyAllsvenskan,MoDo Hockey,https://www.eliteprospects.com/player/1010942/milan-sundstrom
+6,Nazar Privalov,RW/C,KHL,CSKA Moskva,https://www.eliteprospects.com/player/993675/nazar-privalov
+7,Alexis Joseph,C,QMJHL,Saint John Sea Dogs,https://www.eliteprospects.com/player/701451/alexis-joseph
+8,Carter Meyer,C,QMJHL,Québec Remparts,https://www.eliteprospects.com/player/978956/carter-meyer
+9,Andrei Pustovoi,RW/C,KHL,Lokomotiv Yaroslavl,https://www.eliteprospects.com/player/996108/andrei-pustovoi
+10,Brock England,C,WHL,Seattle Thunderbirds,https://www.eliteprospects.com/player/967191/brock-england
+11,Brock Cripps,RD,WHL,Prince Albert Raiders,https://www.eliteprospects.com/player/701389/brock-cripps
+12,Bosse Meijer,C,SHL,Frölunda HC,https://www.eliteprospects.com/player/876780/bosse-meijer
+13,Sammy Nelson,F,NCAA,Univ. of Notre Dame,https://www.eliteprospects.com/player/863816/sammy-nelson
+14,Jamie Glance,RW/C,QMJHL,Saint John Sea Dogs,https://www.eliteprospects.com/player/783136/jamie-glance
+15,Malik L'Italien,LD,QMJHL,Halifax Mooseheads,https://www.eliteprospects.com/player/908578/malik-l-italien
+16,Kayden Stroeder,F,WHL,Edmonton Oil Kings,https://www.eliteprospects.com/player/966892/kayden-stroeder
+17,Cooper McAslan,RD,OHL,London Knights,https://www.eliteprospects.com/player/1022082/cooper-mcaslan
+18,Vilmer Salén Forsberg,G,OHL,Brantford,https://www.eliteprospects.com/player/1010102/vilmer-salen-forsberg
+19,Yevgeni Yakunin,C,MHL,MHK Spartak Moskva,https://www.eliteprospects.com/player/993672/yevgeni-yakunin
+20,Levi Harper,RD,OHL,Saginaw Spirit,https://www.eliteprospects.com/player/747321/levi-harper
+21,Max Calce,C,DEL,Adler Mannheim,https://www.eliteprospects.com/player/879926/max-calce
+22,Jaakko Wycisk,RW/C,OHL,Guelph Storm,https://www.eliteprospects.com/player/701479/jaakko-wycisk
+23,Aleks Kulemin,C,OHL,Kingston Frontenacs,https://www.eliteprospects.com/player/1092115/aleks-kulemin
+24,Nolan Fitzhenry,C,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/690041/nolan-fitzhenry
+25,Noah Davidson,F,WHL,Medicine Hat Tigers,https://www.eliteprospects.com/player/871017/noah-davidson
+26,Luca Santala,C/W,OHL,Kitchener Rangers,https://www.eliteprospects.com/player/1009106/luca-santala
+27,Petr Tomek,C,Czechia,Energie Karlovy Vary,https://www.eliteprospects.com/player/937109/petr-tomek
+28,Maxmilian Mares,C/W,QMJHL,Rimouski Océanic,https://www.eliteprospects.com/player/933159/maxmilian-mares
+29,Vladimir Shtyrkhunov,RD,QMJHL,Shawinigan Cataractes,https://www.eliteprospects.com/player/993668/vladimir-shtyrkhunov
+30,James Scantlebury,C,QMJHL,Québec Remparts,https://www.eliteprospects.com/player/701457/james-scantlebury
+31,Ben Geiger,RD,USHL,USNTDP Juniors,https://www.eliteprospects.com/player/690042/ben-geiger
+32,Ryerson Edgar,C,OHL,Niagara IceDogs,https://www.eliteprospects.com/player/1049432/ryerson-edgar
+33,Bogdan Yakushevsky,RW/LW,OHL,Windsor,https://www.eliteprospects.com/player/993667/bogdan-yakushevsky
+34,Jaxon Jacobson,C,WHL,Brandon Wheat Kings,https://www.eliteprospects.com/player/628056/jaxon-jacobson
+35,Easton Walos,C,OHL,Sarnia Sting,https://www.eliteprospects.com/player/862359/easton-walos
+36,Tyler Hinde,F,OHL,Oshawa,https://www.eliteprospects.com/player/987242/tyler-hinde
+37,Lenni Kokkonen,RD,U20 SM-sarja,Kärpät U20,https://www.eliteprospects.com/player/1113813/lenni-kokkonen
+38,Shaeffer Gordon-Carroll,F,WHL,Medicine Hat Tigers,https://www.eliteprospects.com/player/860250/shaeffer-gordon-carroll
+39,Timothy Kazda,F,OHL,Guelph Storm,https://www.eliteprospects.com/player/891171/timothy-kazda
+40,Gunnar Conboy,C,USHL,Green Bay Gamblers,https://www.eliteprospects.com/player/951205/gunnar-conboy
+41,Diego Gutierrez,RD,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/701427/diego-gutierrez
+42,Dorian Eklund Aspe,C/W,U20 Nationell,Djurgårdens IF U20,https://www.eliteprospects.com/player/971366/dorian-eklund-aspe
+43,Johnny McLaughlin,F,OHL,Windsor Spitfires,https://www.eliteprospects.com/player/968256/johnny-mclaughlin
+44,Daniil Yermolov,F,MHL,Krasnaya Armiya Moskva,https://www.eliteprospects.com/player/993670/daniil-yermolov
+45,Oliver Botka,LD,Slovakia,HK Nitra,https://www.eliteprospects.com/player/961122/oliver-botka
+46,Artem Katsuro,F,WHL,Calgary,https://www.eliteprospects.com/player/993669/artyom-katsuro
+47,Finnegan Sears,LW,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/701476/finnegan-sears
+48,Odin Vauhkonen,D,WHL,Victoria Royals,https://www.eliteprospects.com/player/862394/odin-vauhkonen
+49,Noah Laus,F,OHL,Soo,https://www.eliteprospects.com/player/701349/noah-laus
+50,Freddie Schneider,F,USHL,USNTDP Juniors,https://www.eliteprospects.com/player/951202/freddie-schneider
+51,Oliver Sundberg,RW,U20 Nationell,Djurgårdens IF U20,https://www.eliteprospects.com/player/978511/oliver-sundberg
+52,Douglas Johnsson,RD,U20 Nationell,Skellefteå AIK U20,https://www.eliteprospects.com/player/1063798/douglas-johnsson
+53,Roni Kuukasjärvi,RD,U20 SM-sarja,Ilves U20,https://www.eliteprospects.com/player/1032870/roni-kuukasjarvi
+54,Vilgot Lidén,LD,HockeyAllsvenskan,Leksands IF,https://www.eliteprospects.com/player/919690/vilgot-liden
+55,Max Delisle,F,OHL,Owen Sound,https://www.eliteprospects.com/player/987217/max-delisle
+56,Tomas Selic,RW,Czechia U20,HC Kometa Brno U20,https://www.eliteprospects.com/player/958777/tomas-selic
+57,Boston Tait,LD,WHL,Wenatchee Wild,https://www.eliteprospects.com/player/966908/boston-tait
+58,Cam Warren,F,OHL,North Bay,https://www.eliteprospects.com/player/701379/camryn-warren
+59,Hampus Zirath,RW,U20 Nationell,Djurgårdens IF,https://www.eliteprospects.com/player/937436/hampus-zirath
+60,Patrick Déniger,G,QMJHL,Quebec,https://www.eliteprospects.com/player/619713/patrick-deniger
+61,Ryan Kaczynski,F,OHL,Soo,https://www.eliteprospects.com/player/701313/ryan-kaczynski
+62,Gavin Burcar,F,WHL,Spokane Chiefs,https://www.eliteprospects.com/player/956634/gavin-burcar
+63,Kohyn Eshkawkogan,RD,OHL,Ottawa 67's,https://www.eliteprospects.com/player/890491/kohyn-eshkawkogan
+64,David Huk,C,WHL,Tri-City,https://www.eliteprospects.com/player/977169/david-huk
+65,Lukas Kachlir,RD,Czechia U20,Liberec,https://www.eliteprospects.com/player/917756/lukas-kachlir
+66,Olli Kylmälä,C,U20 SM-sarja,Kärpät U20,https://www.eliteprospects.com/player/1033455/olli-kylmala
+67,Filip Kovalcik,LD,QMJHL,Drummondville,https://www.eliteprospects.com/player/958724/filip-kovalcik
+68,Roberts Naudiņš,C/LW,WHL,Penticton Vees,https://www.eliteprospects.com/player/1008169/roberts-naudins
+69,Kaden McGregor,C,OHL,Brantford,https://www.eliteprospects.com/player/701314/kaden-mcgregor
+70,Oskars Lūks,LD,WHL,Prince Albert,https://www.eliteprospects.com/player/955081/oskars-luks
+71,Benjamin Nyström,C/W,U20 Nationell,Luleå HF U20,https://www.eliteprospects.com/player/1053297/benjamin-nystrom
+72,Eric Tu,G,WHL,Calgary Hitmen,https://www.eliteprospects.com/player/885753/eric-tu
+73,Michal Hartl,C/W,Czechia U20,HC Kometa Brno U20,https://www.eliteprospects.com/player/982803/michal-hartl
+74,Brenner Lammens,C,OHL,Sarnia Sting,https://www.eliteprospects.com/player/1022121/brenner-lammens
+75,Daniil Savin,C,MHL,SKA-1946,https://www.eliteprospects.com/player/1057262/daniil-savin
+76,Jake Prunty,RD,NTDP,U.S. National U18 Team,https://www.eliteprospects.com/player/978951/jake-prunty
+77,Rocco Pelosi,C,USHL,USDP,https://www.eliteprospects.com/player/701312/rocco-pelosi
+78,Trevor Daley Jr.,LW,OHL,Soo,https://www.eliteprospects.com/player/701361/trevor-daley-jr
+79,Drew Roscoe,D,OHL,Saginaw Spirit,https://www.eliteprospects.com/player/701331/drew-roscoe
+80,Adam Nemec,LW,OHL,Brantford,https://www.eliteprospects.com/player/986792/adam-nemec
+81,Ilya Kolmakov,LW,QMJHL,Sherbrooke Phoenix,https://www.eliteprospects.com/player/896021/ilya-kolmakov
+82,Jonas Schwarz,RW/C,U20 SM-sarja,Lukko,https://www.eliteprospects.com/player/915294/jonas-schwarz
+83,Keaton Ardagh,RW,OHL,Brampton Steelheads,https://www.eliteprospects.com/player/987206/keaton-ardagh
+84,Alex Forrest,LD,OHL,Kitchener Rangers,https://www.eliteprospects.com/player/1032811/alex-forrest
+85,Abe Barnett,D,OHL,Brantford Bulldogs,https://www.eliteprospects.com/player/617469/abe-barnett
+86,Loui Karlsson,RW,U20 Nationell,Leksands IF,https://www.eliteprospects.com/player/1009026/loui-karlsson
+87,Artyom Mate,D,QMJHL,Charlottetown Islanders,https://www.eliteprospects.com/player/993673/artyom-mate
+88,Rhett Sather,D,WHL,Spokane Chiefs,https://www.eliteprospects.com/player/628072/rhett-sather
+89,Charlie Murata,F,OHL,Flint,https://www.eliteprospects.com/player/987179/charlie-murata
+90,Genc Ula,D,OHL,Sudbury Wolves,https://www.eliteprospects.com/player/978463/genc-ula
+91,Wiggo Forsberg,F,U20 Nationell,Frölunda HC,https://www.eliteprospects.com/player/971729/wiggo-forsberg
+92,Nolann Héroux,C,QMJHL,Val-d'Or Foreurs,https://www.eliteprospects.com/player/908316/nolann-heroux
+93,Prabh Bhathal,F,WHL,Brandon Wheat Kings,https://www.eliteprospects.com/player/970435/prabh-bhathal
+94,Grady Pichette,RD,WHL,Lethbridge Hurricanes,https://www.eliteprospects.com/player/879898/grady-pichette
+95,Maxim Simko,C,USHL,Muskegon,https://www.eliteprospects.com/player/937119/maxim-simko
+96,Roman Kozhevnikov,LW,VHL,Chelmet Chelyabinsk,https://www.eliteprospects.com/player/995203/roman-kozhevnikov
+97,Illarion Babkin,RD,MHL,MHK Spartak Moskva,https://www.eliteprospects.com/player/1138530/illarion-babkin
+98,Ben Harvey,F,WHL,Prince Albert,https://www.eliteprospects.com/player/701506/ben-harvey
+99,Felix Timraz-Westin,G,U20 Nationell,Växjö Lakers,https://www.eliteprospects.com/player/887865/felix-timraz-westin

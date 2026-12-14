@@ -13,6 +13,12 @@ here. Automated standings updates (`chore: update standings`) do not.
 
 Versions before 2.5.0 were assigned retroactively from the commit history.
 
+## 2.13.0 - 2026-12-13
+- Prospect rankings updated: 99 players, ordered by average rank across
+  Daily Faceoff, THN/Ferrari, TSN/Button and Tankathon, with Sundström moved
+  to 5th and Joseph to 7th. 10 new players added with Elite Prospects links.
+- Prospect Rankings page shows when the rankings were last updated.
+
 ## 2.12.1 - 2026-11-20
 - Prospect rankings combined with a second ranking list: 89 players, hand-set
   top 20, the rest by average rank across both lists. Leagues and teams

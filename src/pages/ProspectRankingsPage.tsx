@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
-import { DRAFT_YEAR } from "../lib/config";
+import { DRAFT_YEAR, PROSPECTS_UPDATED } from "../lib/config";
 import {
   eliteProspectsUrl,
+  formatIsoDate,
   parseProspectsCsv,
   prospectMatchesPositionFilter,
   type Prospect,
@@ -52,6 +53,16 @@ export default function ProspectRankingsPage() {
       </div>
       <p style={{ textAlign: "center", color: "var(--color-text-muted)", marginBottom: "var(--space-2)" }}>
         Ranked board of {DRAFT_YEAR} NHL Draft-eligible prospects.
+      </p>
+      <p
+        style={{
+          textAlign: "center",
+          color: "var(--color-text-muted)",
+          fontSize: "var(--font-size-xs)",
+          marginBottom: "var(--space-1)",
+        }}
+      >
+        Rankings last updated {formatIsoDate(PROSPECTS_UPDATED)}.
       </p>
       <p
         style={{

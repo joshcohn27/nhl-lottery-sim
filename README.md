@@ -46,7 +46,9 @@ club. Team names and logos are trademarks of their respective owners.
   rounds, sourced from Wikipedia/NHL.com/team press releases.
 - `public/data/playoff-results.json` - playoff advancement results, once
   the postseason happens.
-- `public/mock/prospects.csv` - draft-eligible prospect rankings.
+- `public/mock/prospects.csv` - draft-eligible prospect rankings. When
+  you update it, also set `PROSPECTS_UPDATED` in `src/lib/config.ts`; the
+  Prospect Rankings page shows it as the last-updated date.
 - `public/mock/combos.csv` - the 1,001 four-ball lottery combinations and
   which lottery slot each resolves to.
 
