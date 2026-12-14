@@ -13,6 +13,12 @@ here. Automated standings updates (`chore: update standings`) do not.
 
 Versions before 2.5.0 were assigned retroactively from the commit history.
 
+## 2.15.0 - 2026-12-13
+- Theme setting moved from the footer to a sun/moon button at the right end
+  of the header, next to the menu button on mobile. The site still follows
+  the browser's light/dark setting until the button is clicked; a click
+  saves the opposite theme.
+
 ## 2.14.1 - 2026-12-13
 - Prospect Rankings: the last-updated date is now a badge right under the
   page title instead of small grey text.

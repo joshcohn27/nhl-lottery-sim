@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
+import { ThemeToggle } from "./ThemeToggle";
 
 const NAV_TABS = [
   { to: "/", label: "Lottery Sim" },
@@ -32,6 +33,8 @@ export function Header() {
             </NavLink>
           ))}
         </nav>
+
+        <ThemeToggle />
 
         <button
           type="button"

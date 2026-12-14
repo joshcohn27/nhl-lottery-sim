@@ -42,6 +42,11 @@ export function applyTheme(setting: ThemeSetting): void {
   document.documentElement.dataset.theme = resolveTheme(setting, prefersDark);
 }
 
+/** The theme currently on the page, as set by applyTheme or index.html. */
+export function currentTheme(): "light" | "dark" {
+  return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+}
+
 /** Re-applies the theme when the browser setting changes. Returns an unsubscribe. */
 export function watchSystemTheme(onChange: () => void): () => void {
   const query = window.matchMedia(DARK_QUERY);

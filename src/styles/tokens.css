@@ -512,6 +512,46 @@ select {
   border-top: 6px solid var(--color-white);
 }
 
+/* Sun/moon theme toggle at the right end of the header, set apart from the
+   nav tabs by a thin divider. */
+.site-theme-toggle {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-left: var(--space-2);
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-white);
+  cursor: pointer;
+  transition: background 0.15s ease;
+  position: relative;
+}
+
+.site-theme-toggle::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--space-4));
+  top: 6px;
+  bottom: 6px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.site-theme-toggle:hover,
+.site-theme-toggle:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.site-theme-toggle:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 2px;
+}
+
 /* Mobile hamburger toggle: hidden on desktop, shown under the breakpoint below. */
 .site-header-menu-toggle {
   display: none;
@@ -561,6 +601,18 @@ select {
     display: flex;
   }
 
+  /* No nav tabs to separate from on mobile: drop the divider and sit the
+     toggle just left of the hamburger with a bigger tap target. */
+  .site-theme-toggle {
+    width: 40px;
+    height: 40px;
+    margin-left: 0;
+  }
+
+  .site-theme-toggle::before {
+    display: none;
+  }
+
   .site-header-tabs-mobile {
     display: flex;
     flex-direction: column;
@@ -607,20 +659,4 @@ select {
 .site-version {
   margin-top: var(--space-1);
   opacity: 0.7;
-}
-
-.site-theme {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin-top: var(--space-3);
-}
-
-.site-theme select {
-  font-size: var(--font-size-xs);
-  color: var(--color-text);
-  background: var(--color-surface);
-  border: 1px solid var(--color-divider);
-  border-radius: var(--radius-sm);
-  padding: 2px var(--space-2);
 }
