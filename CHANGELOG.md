@@ -13,6 +13,18 @@ here. Automated standings updates (`chore: update standings`) do not.
 
 Versions before 2.5.0 were assigned retroactively from the commit history.
 
+## 2.15.1 - 2026-12-13
+Mobile fixes (desktop unchanged):
+- Draft room action buttons wrap onto extra rows instead of a sideways
+  swipe row that hid most of them.
+- Combo Lookup popup fits small phones: Close stays on screen, smaller
+  title, combinations on one line.
+- Lottery balls stay inside the card on the smallest phones.
+- Bigger tap areas for the favorite star and Select All / Clear.
+- Header shows "NHL Mock Draft" on phones so the name isn't cut off.
+- Prospect Rankings shows position, league and team under each name on
+  phones instead of in columns off-screen.
+
 ## 2.15.0 - 2026-12-13
 - Theme setting moved from the footer to a sun/moon button at the right end
   of the header, next to the menu button on mobile. The site still follows
